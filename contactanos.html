@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contáctanos</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ---- CONTACTANOS PAGE STYLES ---- */
+    .contacto-page {
+      min-height: calc(100vh - var(--navbar-h));
+      margin-top: var(--navbar-h);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    /* LEFT — dark panel with info */
+    .contacto-left {
+      background: var(--color-dark);
+      padding: 80px 64px 80px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 56px;
+      border-right: 1px solid rgba(184,156,114,0.12);
+    }
+
+    .contacto-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      font-weight: 300;
+      letter-spacing: 0.18em;
+      color: var(--color-white);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .contacto-tagline {
+      font-size: 0.82rem;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.6);
+      font-weight: 300;
+      max-width: 380px;
+    }
+    .contacto-tagline strong {
+      color: var(--color-white);
+      font-weight: 500;
+    }
+
+    .contacto-info-block {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .contacto-info-block h6 {
+      font-family: var(--font-body);
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      color: var(--color-accent);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .contacto-info-block a,
+    .contacto-info-block p {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.65);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: color var(--transition);
+      font-weight: 300;
+    }
+    .contacto-info-block a:hover { color: var(--color-accent); }
+
+    .contacto-ubicaciones {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .ubicacion-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.65);
+      font-weight: 300;
+    }
+    .ubicacion-item a {
+      color: rgba(255,255,255,0.65);
+      transition: color var(--transition);
+    }
+    .ubicacion-item a:hover { color: var(--color-accent); }
+    .pin-icon {
+      width: 14px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* AGENDA CTA */
+    .agenda-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--color-accent);
+      color: var(--color-dark);
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 16px 36px;
+      position: relative;
+      overflow: hidden;
+      transition: opacity 0.3s ease;
+      align-self: flex-start;
+    }
+    .agenda-cta:hover { opacity: 0.85; }
+    .agenda-cta svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* RIGHT — image panel */
+    .contacto-right {
+      position: relative;
+      min-height: 500px;
+      overflow: hidden;
+    }
+    .contacto-right__img {
+      position: absolute;
+      inset: 0;
+      /*
+        ▶ IMAGEN PROPIA: background-image: url('images/contacto-bg.jpg');
+      */
+      background-image: url('https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/dWxBxXvGk7u4906D/7_estar_tv_ia-mp8q3V4xnWIGrN5W.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .contacto-right__img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(20,18,14,0.3);
+    }
+    .contacto-right__overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px;
+      text-align: center;
+    }
+    .arrow-up-icon {
+      width: 56px;
+      opacity: 0.8;
+      animation: floatUp 2.5s ease-in-out infinite;
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-10px); }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .contacto-page {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+      }
+      .contacto-left {
+        padding: 60px 32px;
+        gap: 40px;
+        border-right: none;
+        border-bottom: 1px solid rgba(184,156,114,0.12);
+      }
+      .contacto-right {
+        min-height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar scrolled" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Café Brulee</a></li>
+            <li><a href="clap-haus.html">Habitación Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        
+        <li><a href="contactanos.html" class="active">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- MAIN SPLIT LAYOUT -->
+  <main class="contacto-page">
+
+    <!-- LEFT INFO PANEL -->
+    <div class="contacto-left">
+
+      <h1 class="contacto-title">Contáctanos</h1>
+
+      <!-- Tagline -->
+      <p class="contacto-tagline">
+        Te ofrecemos toda la información sobre nuestros servicios y soluciones. Recibe asesoría personalizada.<br><br>
+        <!-- ✏️ EDITA ESTE TEXTO -->
+        <strong>¡Da el primer paso hacia tu proyecto ideal!</strong>
+      </p>
+
+      <!-- Contacto directo -->
+      <div class="contacto-info-block">
+        <h6>Contacto</h6>
+        <!-- ✏️ EDITA TELÉFONO Y CORREO -->
+        <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" style="flex-shrink:0;color:var(--color-accent)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          (+57) 312 290 2278
+        </a>
+        <a href="mailto:comercial@valuzarquitectura.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="15" height="15" style="flex-shrink:0;color:var(--color-accent)"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          valencruz.espacios@gmail.com
+        </a>
+      </div>
+
+      <!-- Ubicaciones -->
+      <div class="contacto-info-block">
+        <h6>Ubicacion</h6>
+        <div class="contacto-ubicaciones">
+          <!-- ✏️ EDITA LAS UBICACIONES -->
+          <div class="ubicacion-item">
+            <svg class="pin-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--color-accent)"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">Rionegro,  Antioquia</a>
+          </div>
+          
+        </div>
+      </div>
+
+      <!-- Agendar cita -->
+      <!-- ✏️ EDITA EL ENLACE DE GOOGLE CALENDAR -->
+      <a
+        href="https://calendar.app.google/rioR5Tmu6TkgEqvh7"
+        target="_blank"
+        rel="noopener"
+        class="agenda-cta"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Agenda tu cita
+      </a>
+
+    </div>
+
+    <!-- RIGHT IMAGE PANEL -->
+    <div class="contacto-right">
+      <div class="contacto-right__img"></div>
+      <div class="contacto-right__overlay">
+        <!-- Flecha animada decorativa -->
+        <svg class="arrow-up-icon" viewBox="0 0 86 93" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M43 93V10M43 10L10 43M43 10L76 43" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M43 70V4M43 4L10 37M43 4L76 37" stroke="rgba(184,156,114,0.6)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h6>CONTACTO</h6>
+          <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">(+57) 312 290 2278</a>
+          <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+        </div>
+        <div class="footer__col footer__logo-col">
+          <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+        </div>
+        <div class="footer__col footer__address">
+          <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+            Rionegro, Antioquia, Colombia.
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

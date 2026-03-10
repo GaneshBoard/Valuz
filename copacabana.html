@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Café Brulee</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html" class="active">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Cafe Brulee</a></li>
+            <li><a href="clap-haus.html">Habitacion Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+       
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="inner-hero" style="margin-top:var(--navbar-h)">
+    <div class="inner-hero__bg" style="background-image:url('images/Cafe\ Brule/render 2 cafe.png');
+    /* ▶ IMAGEN PROPIA: background-image:url('images/copacabana-hero.jpg'); */"></div>
+    <div class="inner-hero__content">
+      <h1>Cafe Brulee</h1>
+      <p class="inner-hero__sub">Sabaneta — Antioquia</p>
+    </div>
+  </section>
+
+  <main class="proyecto-detail">
+    <div class="page-wrap">
+
+      <div class="proyecto-gallery proyecto-gallery--wide" style="margin-bottom:4px">
+        <img src="images/Cafe Brule/render 2 cafe.png" alt="Cafe Brulee principal" loading="lazy">
+        <!-- ▶ IMAGEN PROPIA: <img src="images/copacabana-1.jpg" alt="..."> -->
+      </div>
+
+      <div class="proyecto-text">
+        <!-- ✏️ EDITA EL TEXTO DEL PROYECTO -->
+        <p>Proyecto de espacio comercial para una cafetería ubicada en Sabaneta, Antioquia. El espacio fue concebido bajo un estilo contemporáneo, combinando materiales naturales, tonos neutros y madera clara para crear un ambiente cálido y acogedor.</p>
+        <p>La iluminación cálida y la integración de vegetación aportan frescura y equilibrio al espacio, generando una atmósfera tranquila y agradable pensada para disfrutar del café y la experiencia del lugar.</p>
+      
+           </div>
+
+      <!-- GALERÍA MEDIA -->
+      <div class="proyecto-gallery" style="margin-bottom:4px">
+        <img src="images/Cafe Brule/render 11 cafe.png" alt="Planta A" loading="lazy">
+        <img src="images/Cafe Brule/render 12 cafe.png" alt="Interior" loading="lazy">
+        <img src="images/Cafe Brule/render 6 cafe.png" alt="Fachada 3" loading="lazy">
+        <img src="images/Cafe Brule/render 8 cafe.png" alt="Fachada 3" loading="lazy">
+        
+      </div>
+
+      <!-- GALERÍA BAJA -->
+      <div class="proyecto-gallery proyecto-gallery--wide" style="margin-bottom:4px">
+        <img src="images/Cafe Brule/cafe principal.png" alt="Interior sala" loading="lazy">
+        
+      </div>
+      
+
+      
+
+      <div class="proyecto-specs">
+        <div class="proyecto-specs__col">
+          <h5>Ficha técnica</h5>
+          <!-- ✏️ EDITA LAS ESPECIFICACIONES -->
+          <p><strong style="color:rgba(255,255,255,0.85)">Ubicación:</strong> Sabaneta, Antioquia</p>
+          <p><strong style="color:rgba(255,255,255,0.85)">Categoría:</strong> Diseño Comercial</p>
+        </div>
+        <div class="proyecto-specs__col">
+          <h5>Servicios</h5>
+          <p>Diseño comercial · Diseño de mobiliario · Asesoría de materiales</p>
+        </div>
+      </div>
+
+      
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <h6>CONTACTO</h6>
+        <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">(+57) 312 290 2278</a>
+        <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+      </div>
+      <div class="footer__col footer__logo-col">
+        <!-- Logo footer: <img src="images/logo-footer.png" alt="Valuz"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+      </div>
+      <div class="footer__col footer__address">
+        <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+          Rionegro, Antioquia, Colombia.
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

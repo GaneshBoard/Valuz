@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Servicios</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Cafe Brulee</a></li>
+            <li><a href="clap-haus.html">Habitacion Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html" class="active">SERVICIOS</a></li>
+        
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- HERO -->
+  <section class="inner-hero" style="margin-top:var(--navbar-h)">
+    <div class="inner-hero__bg" style="background-image:url('https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/dWxBxXvGk7u4906D/7_estar_tv_ia-mp8q3V4xnWIGrN5W.png');
+    /* ▶ IMAGEN PROPIA: background-image:url('images/servicios-hero.jpg'); */"></div>
+    <div class="inner-hero__content">
+      <h1>Servicios</h1>
+    </div>
+  </section>
+
+  <section class="servicios-section">
+    <div class="page-wrap">
+
+      <div class="servicios-intro">
+        <!-- ✏️ EDITA TÍTULO Y SUBTÍTULO -->
+        <h2>Conoce nuestros servicios</h2>
+        <p>En Valuz Estudio  ofrecemos soluciones completas a través de servicios integrales con atención personalizada.</p>
+      </div>
+
+      <div class="servicios-grid">
+
+        <!-- ✏️ SERVICIO 1 — Fabricación de mobiliario -->
+        <div class="servicio-card">
+          <img class="servicio-card__img"
+            src="images/Servicios/mobiliariopersonalizado.png"
+            alt="Fabricación de mobiliario"
+            loading="lazy"
+          >
+          <!-- ▶ IMAGEN PROPIA: <img class="servicio-card__img" src="images/servicio-mobiliario.jpg" alt="..."> -->
+          <div class="servicio-card__body">
+            <p class="servicio-card__num">01</p>
+            <h3 class="servicio-card__name">Mobiliario personalizado</h3>
+            <!-- ✏️ EDITA LA DESCRIPCIÓN -->
+            <p class="servicio-card__desc">Diseñamos mobiliario a medida pensado para integrarse perfectamente a cada espacio. Cada pieza combina funcionalidad, estética y materiales cuidadosamente seleccionados, creando soluciones únicas que complementan nuestros proyectos de diseño.</p>
+          </div>
+        </div>
+
+        <!-- ✏️ SERVICIO 2 — Interiorismo -->
+        <div class="servicio-card">
+          <img class="servicio-card__img"
+            src="images/Servicios/diseño interior.png"
+            alt="Interiorismo"
+            loading="lazy"
+          >
+          <div class="servicio-card__body">
+            <p class="servicio-card__num">02</p>
+            <h3 class="servicio-card__name">Diseño interior </h3>
+            <p class="servicio-card__desc">Creamos espacios funcionales, armónicos y con identidad. A través del diseño interior buscamos mejorar la experiencia y la calidad de vida de quienes habitan el espacio, cuidando la distribución, los materiales, la iluminación y cada detalle del ambiente.</p>
+          </div>
+        </div>
+
+        <!-- ✏️ SERVICIO 3 — Ejecución de obra -->
+        <div class="servicio-card">
+          <img class="servicio-card__img"
+            src="images/Servicios/diseño comercial.png"
+            alt="Diseño comercial"
+            loading="lazy"
+          >
+          <div class="servicio-card__body">
+            <p class="servicio-card__num">03</p>
+            <h3 class="servicio-card__name">Diseño comercial</h3>
+            <p class="servicio-card__desc">Desarrollamos espacios comerciales pensados para potenciar la identidad de cada marca y mejorar la experiencia del cliente. Diseñamos cafeterías, locales y espacios de atención que combinan estética, funcionalidad y estrategia.</p>
+          </div>
+        </div>
+
+        <!-- ✏️ SERVICIO 4 — Diseño arquitectónico -->
+        <div class="servicio-card">
+          <img class="servicio-card__img"
+            src="images/Servicios/3d y render.png"
+            alt="Diseño arquitectónico"
+            loading="lazy"
+          >
+          <div class="servicio-card__body">
+            <p class="servicio-card__num">04</p>
+            <h3 class="servicio-card__name">Modelado 3D y renderizado</h3>
+            <p class="servicio-card__desc">Realizamos modelado 3D y visualización arquitectónica que permiten comprender el proyecto antes de su ejecución. A través de renders realistas mostramos materiales, iluminación y atmósferas para visualizar cada detalle del diseño.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CIERRE -->
+      <div class="servicios-closing">
+        <!-- ✏️ EDITA FRASE Y ENLACE CTA -->
+        <p>En Valuz Studio diseñamos espacios interiores y comerciales, creando soluciones funcionales, estéticas y adaptadas a cada cliente.</p>
+        <a href="contactanos.html" class="btn-cta">Contáctanos</a>
+      </div>
+
+    </div>
+  </section>
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h6>CONTACTO</h6>
+          <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">(+57) 312 290 2278</a>
+          <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+        </div>
+        <div class="footer__col footer__logo-col">
+          <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+        </div>
+        <div class="footer__col footer__address">
+          <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+            Rionegro, Antioquia, Colombia.
+          </a>
+        </div>
+      </div>
+    </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nosotros</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="nosotros.html" class="active">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Cafe Brulee</a></li>
+            <li><a href="clap-haus.html">Habitacion Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+       
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="inner-hero" style="margin-top:var(--navbar-h)">
+    <div class="inner-hero__bg" style="background-image:url('images/Banner\ Nosotros\ DF.png');
+    /* ▶ IMAGEN PROPIA: background-image:url('images/nosotros-hero.jpg'); */"></div>
+    <div class="inner-hero__content">
+      <h1>Nosotros</h1>
+    </div>
+  </section>
+
+  <section class="nosotros-intro">
+    <div class="page-wrap">
+      <p class="nosotros-intro__tag">¿Quiénes somos?</p>
+      <h2>Valuz</h2>
+      <!-- ✏️ EDITA EL TEXTO AQUÍ -->
+      <p>Es un estudio de diseño de interiores y espacios comerciales donde la estética, la funcionalidad y la intención se encuentran. Creamos conceptos y espacios pensados para generar experiencias, cuidando cada detalle desde la distribución hasta la selección de materiales.</p>
+      <p>Creemos en espacios que conectan con las personas, integrando luz, naturaleza y diseño para dar vida a proyectos auténticos, funcionales y con identidad. Acompañamos a nuestros clientes desde la idea inicial hasta el desarrollo del diseño, transformando visiones en espacios reales.</p>
+      </div>
+  </section>
+
+  <section class="lo-que-hacemos">
+    <div class="page-wrap">
+      <h2 class="lo-que-hacemos__header">Lo que hacemos</h2>
+      <p class="lo-que-hacemos__sub"> En Valuz Studio diseñamos interiores y espacios comerciales donde la estética, la funcionalidad y la intención se unen para crear experiencias a través del espacio.</p>
+      <div class="lo-que-hacemos__grid">
+        <div class="lqh-card">
+          <!-- ▶ IMAGEN PROPIA: <img src="images/nosotros-1.jpg" alt="..."> -->
+          <img src="images/Visualizacion.jpeg" alt="Visualizaciones 3D" loading="lazy">
+          <div class="lqh-card__overlay">
+            <!-- ✏️ EDITA TEXTO -->
+            <p class="lqh-card__text">Diseño y visualización:
+              Desarrollamos conceptos, distribución de espacios, planos y renders 3D que permiten visualizar el proyecto antes de su ejecución.
+            </p>
+            
+          </div>
+        </div>
+        <div class="lqh-card">
+          <img src="images/Materialidad.png" alt="Centro de producción" loading="lazy">
+          <div class="lqh-card__overlay">
+            <p class="lqh-card__text">Concepto y materialidad:
+Definimos materiales, iluminación, colores y detalles que construyen la identidad y atmósfera de cada espacio.</p>
+          </div>
+        </div>
+        <div class="lqh-card">
+          <img src="images/Asesoria.png" alt="Acompañamiento profesional" loading="lazy">
+          <div class="lqh-card__overlay">
+            <p class="lqh-card__text">Asesoría y acompañamiento:
+Acompañamos a nuestros clientes desde la idea inicial hasta el desarrollo del diseño, cuidando cada decisión del proceso.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h6>CONTACTO</h6>
+          <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">(+57) 312 290 2278</a>
+          <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+        </div>
+        <div class="footer__col footer__logo-col">
+          <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+        </div>
+        <div class="footer__col footer__address">
+          <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+            Rionegro, Antioquia, Colombia.
+          </a>
+        </div>
+      </div>
+    </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

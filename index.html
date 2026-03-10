@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valuz Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html" class="active">INICIO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Café Brulee</a></li>
+            <li><a href="clap-haus.html">Habitación Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+       
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <!--
+        IMAGEN HERO: Reemplaza la imagen de fondo en css/style.css
+        en la sección .hero__bg { background-image: url(...) }
+        O agrega aquí: <img src="images/hero.jpg" alt="Proyecto">
+      -->
+    </div>
+    <div class="hero__content">
+      <div class="hero__icon">
+       <img src="images/Iconos/incono baner.png" alt=""> <!-- Logo blanco pequeño: <img src="images/logo-blanco.png" alt=""> -->
+      </div>
+      <a
+        href="https://wa.me/+573122902278"
+        class="hero__cta"
+        target="_blank"
+        rel="noopener"
+      >
+        Contáctanos ¡aquí!
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <h6>CONTACTO</h6>
+        <a
+          href="https://wa.me/+573122902278"
+          target="_blank"
+          rel="noopener"
+        >(+57) 312 290 2278</a>
+        <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+      </div>
+      <div class="footer__col footer__logo-col">
+        <!-- Logo footer: <img src="images/logo-footer.png" alt="Valuz"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+      </div>
+      <div class="footer__col footer__address">
+        <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+          Rionegro, Antioquia, Colombia.
+        </a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

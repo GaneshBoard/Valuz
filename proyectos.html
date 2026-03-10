@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyectos</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/pages.css"/>
+  <link href="images/Iconos/Valuz Favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <a href="index.html">
+        <!-- Reemplaza con tu logo real: <img src="images/logo.png" alt="Valuz Arquitectura"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz Arquitectura">
+      </a>
+    </div>
+    <nav class="navbar__menu" id="navMenu">
+      <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li class="dropdown">
+          <a href="proyectos.html" class="active">PROYECTOS <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="casa-colina.html">Cocina nami</a></li>
+            <li><a href="copacabana.html">Cafe Brulee</a></li>
+            <li><a href="clap-haus.html">Habitacion Aura</a></li>
+          </ul>
+        </li>
+        <li><a href="servicios.html">SERVICIOS</a></li>
+        
+        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="inner-hero" style="margin-top:var(--navbar-h)">
+    <div class="inner-hero__bg" style="background-image:url('images/render\ 2\ cafe.png');
+    /* ▶ IMAGEN PROPIA: background-image:url('images/proyectos-hero.jpg'); */"></div>
+    <div class="inner-hero__content">
+      <h1>Proyectos</h1>
+      <p class="inner-hero__sub">Destacados</p>
+    </div>
+  </section>
+
+  <section class="proyectos-section">
+    <div class="page-wrap">
+      <div class="proyectos-section__header">
+        <h2 class="proyectos-section__title">Proyectos</h2>
+        <span class="proyectos-section__subtitle">Destacados</span>
+      </div>
+
+      <div class="proyectos-grid">
+
+        <!-- ✏️ TARJETA 1 — Edita nombre, ubicación, enlace e imagen -->
+        <a href="casa-colina.html" class="proyecto-card">
+          <img
+            src="images/Cocina nami/principal segunda.png"
+            alt="Casa Colina"
+            loading="lazy"
+          >
+          <!-- ▶ IMAGEN PROPIA: <img src="images/proyecto-casa-colina.jpg" alt="Casa Colina"> -->
+          <div class="proyecto-card__info">
+            <span class="proyecto-card__name">Cocina Nami</span>
+            <span class="proyecto-card__loc">Retiro — Antioquia</span>
+          </div>
+        </a>
+
+        <!-- ✏️ TARJETA 2 -->
+        <a href="copacabana.html" class="proyecto-card">
+          <img
+            src="images/Cafe Brule/render 6 cafe.png"
+            alt="Cafe Brulee"
+            loading="lazy"
+          >
+          <div class="proyecto-card__info">
+            <span class="proyecto-card__name">Cafe Brulee</span>
+            <span class="proyecto-card__loc">Sabaneta — Antioquia</span>
+          </div>
+        </a>
+
+        <!-- ✏️ TARJETA 3 -->
+        <a href="clap-haus.html" class="proyecto-card">
+          <img
+            src="images/Habitacion Aura/render 4 habita.png"
+            alt="Clap Haus"
+            loading="lazy"
+          >
+          <div class="proyecto-card__info">
+            <span class="proyecto-card__name">Habitación Aura</span>
+            <span class="proyecto-card__loc">Rionegro — Antioquia</span>
+          </div>
+        </a>
+
+        <!-- ✏️ AGREGA MÁS TARJETAS AQUÍ con el mismo bloque <a class="proyecto-card"> -->
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <h6>CONTACTO</h6>
+        <a href="https://wa.me/+573122902278" target="_blank" rel="noopener">(+57) 312 290 2278</a>
+        <a href="mailto:valencruz.espacios@gmail.com">valencruz.espacios@gmail.com</a>
+      </div>
+      <div class="footer__col footer__logo-col">
+        <!-- Logo footer: <img src="images/logo-footer.png" alt="Valuz"> -->
+        <img src="images/Logos/Valuz Logo 100x.png" alt="Valuz">
+      </div>
+      <div class="footer__col footer__address">
+        <a href="https://maps.app.goo.gl/eoiSscSBGMbJQ6ZS6" target="_blank" rel="noopener">
+          Rionegro, Antioquia, Colombia.
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
